@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+
+    <style>
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Event Registration</h1>
+
+    <form id="registrationForm">
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter Name"
+        >
+        <br><br>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+        >
+        <br><br>
+
+        <select name="event">
+
+            <option value="">Select Event</option>
+            <option value="Music Fest">Music Fest</option>
+            <option value="Art Workshop">Art Workshop</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+            Register
+        </button>
+
+        <p class="error" id="errorMsg"></p>
+
+    </form>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
